@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local test scratch files
+order.json
+
+# Kafka local data (if ever placed inside the repo)
+kraft-combined-logs/
+logs/
+
+# Claude Code local settings (machine-specific)
+.claude/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
